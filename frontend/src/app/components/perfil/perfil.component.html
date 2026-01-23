@@ -1,0 +1,49 @@
+<div class="perfil-container">
+  <!-- Loading state -->
+  <div class="loading" *ngIf="isLoading">
+    <div class="spinner"></div>
+    <p>Cargando perfil...</p>
+  </div>
+
+  <!-- Error state -->
+  <div class="alert alert-error" *ngIf="errorMessage && !isLoading">
+    {{ errorMessage }}
+  </div>
+
+  <!-- Perfil cargado -->
+  <div class="perfil-card" *ngIf="!isLoading && usuario">
+    <!-- Header del perfil -->
+    <div class="perfil-header">
+      <div class="avatar">
+        {{ usuario.nombre.charAt(0).toUpperCase() }}
+      </div>
+      <h1>{{ usuario.nombre }}</h1>
+      <p class="email">{{ usuario.email }}</p>
+    </div>
+
+    <!-- Información del perfil -->
+    <div class="perfil-info">
+      <div class="info-item">
+        <span class="label">ID de Usuario:</span>
+        <span class="value">{{ usuario.id }}</span>
+      </div>
+      <div class="info-item">
+        <span class="label">Nombre:</span>
+        <span class="value">{{ usuario.nombre }}</span>
+      </div>
+      <div class="info-item">
+        <span class="label">Email:</span>
+        <span class="value">{{ usuario.email }}</span>
+      </div>
+      <div class="info-item">
+        <span class="label">Miembro desde:</span>
+        <span class="value">{{ usuario.createdAt | date:'dd/MM/yyyy' }}</span>
+      </div>
+    </div>
+
+    <!-- Botón cerrar sesión -->
+    <button class="btn-logout" (click)="cerrarSesion()">
+      Cerrar Sesión
+    </button>
+  </div>
+</div>

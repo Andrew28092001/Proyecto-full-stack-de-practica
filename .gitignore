@@ -1,0 +1,44 @@
+# ============================================
+# BACKEND (Java/Maven)
+# ============================================
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+backend/.idea/
+backend/*.iml
+backend/*.iws
+backend/*.class
+backend/*.log
+
+# ============================================
+# FRONTEND (Angular/Node)
+# ============================================
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.vscode/
+frontend/*.log
+
+# ============================================
+# SISTEMAS OPERATIVOS
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================
+# IDEs
+# ============================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ============================================
+# OTROS
+# ============================================
+*.bak
+*.tmp
+*.temp
